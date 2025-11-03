@@ -1,0 +1,392 @@
+[
+  {
+    "id": "1",
+    "name": "iPhone 15 Pro",
+    "description": "Latest iPhone with advanced camera system and A17 Pro chip",
+    "price": 999.99,
+    "category": "Electronics",
+    "brand": "Apple",
+    "sku": "IPH15PRO-128-BLK",
+    "stock": 50,
+    "images": [
+      "https://example.com/iphone15pro1.jpg",
+      "https://example.com/iphone15pro2.jpg"
+    ],
+    "specifications": {
+      "color": "Black",
+      "storage": "128GB",
+      "screen": "6.1 inch",
+      "camera": "48MP",
+      "battery": "Up to 23 hours"
+    },
+    "isActive": true,
+    "rating": 4.5,
+    "reviewCount": 150,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Samsung Galaxy S24",
+    "description": "Premium Android smartphone with AI-powered features",
+    "price": 899.99,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "sku": "SGS24-256-BLU",
+    "stock": 30,
+    "images": [
+      "https://example.com/galaxys24-1.jpg",
+      "https://example.com/galaxys24-2.jpg"
+    ],
+    "specifications": {
+      "color": "Blue",
+      "storage": "256GB",
+      "screen": "6.2 inch",
+      "camera": "50MP",
+      "battery": "Up to 24 hours"
+    },
+    "isActive": true,
+    "rating": 4.3,
+    "reviewCount": 89,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "MacBook Pro 14\"",
+    "description": "Powerful laptop with M3 Pro chip for professionals",
+    "price": 1999.99,
+    "category": "Computers",
+    "brand": "Apple",
+    "sku": "MBP14-M3PRO-512",
+    "stock": 25,
+    "images": [
+      "https://example.com/macbookpro1.jpg",
+      "https://example.com/macbookpro2.jpg"
+    ],
+    "specifications": {
+      "color": "Space Gray",
+      "storage": "512GB SSD",
+      "screen": "14.2 inch Liquid Retina XDR",
+      "processor": "M3 Pro",
+      "memory": "18GB Unified Memory"
+    },
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 67,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "Dell XPS 13",
+    "description": "Ultra-thin laptop with stunning display and long battery life",
+    "price": 1299.99,
+    "category": "Computers",
+    "brand": "Dell",
+    "sku": "XPS13-512-SIL",
+    "stock": 40,
+    "images": [
+      "https://example.com/dellxps1.jpg",
+      "https://example.com/dellxps2.jpg"
+    ],
+    "specifications": {
+      "color": "Silver",
+      "storage": "512GB SSD",
+      "screen": "13.4 inch FHD+",
+      "processor": "Intel Core i7",
+      "memory": "16GB LPDDR5"
+    },
+    "isActive": true,
+    "rating": 4.2,
+    "reviewCount": 123,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "Sony WH-1000XM5",
+    "description": "Industry-leading noise canceling wireless headphones",
+    "price": 399.99,
+    "category": "Audio",
+    "brand": "Sony",
+    "sku": "WH1000XM5-BLK",
+    "stock": 60,
+    "images": [
+      "https://example.com/sonyheadphones1.jpg",
+      "https://example.com/sonyheadphones2.jpg"
+    ],
+    "specifications": {
+      "color": "Black",
+      "type": "Over-ear",
+      "battery": "Up to 30 hours",
+      "connectivity": "Bluetooth 5.2",
+      "features": "Active Noise Cancellation"
+    },
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 234,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "6",
+    "name": "AirPods Pro 2nd Gen",
+    "description": "Active noise cancellation with spatial audio",
+    "price": 249.99,
+    "category": "Audio",
+    "brand": "Apple",
+    "sku": "APP2-WHT",
+    "stock": 75,
+    "images": [
+      "https://example.com/airpods1.jpg",
+      "https://example.com/airpods2.jpg"
+    ],
+    "specifications": {
+      "color": "White",
+      "type": "In-ear",
+      "battery": "Up to 6 hours",
+      "connectivity": "Bluetooth 5.3",
+      "features": "Active Noise Cancellation, Spatial Audio"
+    },
+    "isActive": true,
+    "rating": 4.4,
+    "reviewCount": 189,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "7",
+    "name": "Nike Air Max 270",
+    "description": "Comfortable running shoes with Max Air cushioning",
+    "price": 150.00,
+    "category": "Fashion",
+    "brand": "Nike",
+    "sku": "NAM270-BLK-10",
+    "stock": 100,
+    "images": [
+      "https://example.com/nike1.jpg",
+      "https://example.com/nike2.jpg"
+    ],
+    "specifications": {
+      "color": "Black",
+      "size": "10",
+      "material": "Mesh and Synthetic",
+      "type": "Running Shoes",
+      "features": "Max Air Cushioning"
+    },
+    "isActive": true,
+    "rating": 4.1,
+    "reviewCount": 312,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "8",
+    "name": "Adidas Ultraboost 22",
+    "description": "High-performance running shoes with Boost technology",
+    "price": 180.00,
+    "category": "Fashion",
+    "brand": "Adidas",
+    "sku": "AUB22-WHT-9",
+    "stock": 80,
+    "images": [
+      "https://example.com/adidas1.jpg",
+      "https://example.com/adidas2.jpg"
+    ],
+    "specifications": {
+      "color": "White",
+      "size": "9",
+      "material": "Primeknit",
+      "type": "Running Shoes",
+      "features": "Boost Technology"
+    },
+    "isActive": true,
+    "rating": 4.3,
+    "reviewCount": 156,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "9",
+    "name": "The Great Gatsby",
+    "description": "Classic American novel by F. Scott Fitzgerald",
+    "price": 12.99,
+    "category": "Books",
+    "brand": "Penguin Classics",
+    "sku": "TGG-PC-001",
+    "stock": 200,
+    "images": [
+      "https://example.com/gatsby1.jpg",
+      "https://example.com/gatsby2.jpg"
+    ],
+    "specifications": {
+      "format": "Paperback",
+      "pages": "180",
+      "language": "English",
+      "publisher": "Penguin Classics",
+      "isbn": "9780141182636"
+    },
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 89,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "10",
+    "name": "1984",
+    "description": "Dystopian novel by George Orwell",
+    "price": 14.99,
+    "category": "Books",
+    "brand": "Signet Classics",
+    "sku": "1984-SC-001",
+    "stock": 150,
+    "images": [
+      "https://example.com/1984-1.jpg",
+      "https://example.com/1984-2.jpg"
+    ],
+    "specifications": {
+      "format": "Paperback",
+      "pages": "328",
+      "language": "English",
+      "publisher": "Signet Classics",
+      "isbn": "9780451524935"
+    },
+    "isActive": true,
+    "rating": 4.6,
+    "reviewCount": 124,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "11",
+    "name": "Canon EOS R5",
+    "description": "Professional mirrorless camera with 45MP sensor",
+    "price": 3899.99,
+    "category": "Photography",
+    "brand": "Canon",
+    "sku": "CER5-BODY",
+    "stock": 15,
+    "images": [
+      "https://example.com/canon1.jpg",
+      "https://example.com/canon2.jpg"
+    ],
+    "specifications": {
+      "sensor": "45MP Full Frame",
+      "type": "Mirrorless",
+      "video": "8K RAW",
+      "connectivity": "WiFi, Bluetooth",
+      "features": "In-body Image Stabilization"
+    },
+    "isActive": true,
+    "rating": 4.9,
+    "reviewCount": 45,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "12",
+    "name": "Sony A7 IV",
+    "description": "Full-frame mirrorless camera with 33MP sensor",
+    "price": 2498.00,
+    "category": "Photography",
+    "brand": "Sony",
+    "sku": "SA7IV-BODY",
+    "stock": 20,
+    "images": [
+      "https://example.com/sonycamera1.jpg",
+      "https://example.com/sonycamera2.jpg"
+    ],
+    "specifications": {
+      "sensor": "33MP Full Frame",
+      "type": "Mirrorless",
+      "video": "4K 60fps",
+      "connectivity": "WiFi, Bluetooth",
+      "features": "5-axis Image Stabilization"
+    },
+    "isActive": true,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "13",
+    "name": "iPad Pro 12.9\"",
+    "description": "Professional tablet with M2 chip and Liquid Retina XDR display",
+    "price": 1099.99,
+    "category": "Electronics",
+    "brand": "Apple",
+    "sku": "IPP12-M2-256",
+    "stock": 35,
+    "images": [
+      "https://example.com/ipad1.jpg",
+      "https://example.com/ipad2.jpg"
+    ],
+    "specifications": {
+      "color": "Space Gray",
+      "storage": "256GB",
+      "screen": "12.9 inch Liquid Retina XDR",
+      "processor": "M2",
+      "connectivity": "WiFi + Cellular"
+    },
+    "isActive": true,
+    "rating": 4.7,
+    "reviewCount": 92,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "14",
+    "name": "Samsung Galaxy Tab S9",
+    "description": "Premium Android tablet with S Pen included",
+    "price": 799.99,
+    "category": "Electronics",
+    "brand": "Samsung",
+    "sku": "SGTS9-256-WHT",
+    "stock": 28,
+    "images": [
+      "https://example.com/samsungtab1.jpg",
+      "https://example.com/samsungtab2.jpg"
+    ],
+    "specifications": {
+      "color": "White",
+      "storage": "256GB",
+      "screen": "11 inch Dynamic AMOLED 2X",
+      "processor": "Snapdragon 8 Gen 2",
+      "features": "S Pen Included"
+    },
+    "isActive": true,
+    "rating": 4.4,
+    "reviewCount": 67,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "15",
+    "name": "HP Pavilion 15",
+    "description": "Affordable laptop for everyday computing",
+    "price": 599.99,
+    "category": "Computers",
+    "brand": "HP",
+    "sku": "HPP15-512-BLK",
+    "stock": 55,
+    "images": [
+      "https://example.com/hp1.jpg",
+      "https://example.com/hp2.jpg"
+    ],
+    "specifications": {
+      "color": "Black",
+      "storage": "512GB SSD",
+      "screen": "15.6 inch FHD",
+      "processor": "Intel Core i5",
+      "memory": "8GB DDR4"
+    },
+    "isActive": true,
+    "rating": 4.0,
+    "reviewCount": 145,
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-01-15T10:30:00.000Z"
+  }
+]
